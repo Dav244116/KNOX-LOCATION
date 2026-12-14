@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KNOX LOCATION</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Map library -->
+    <link rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">KNOX<span> LOCATION</span></div>
+        <div class="online">● GPS READY</div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="location-icon">⌖</div>
+            <h1>LOCATION SHARING</h1>
+            <p>Find your position and share it with permission.</p>
+
+            <button id="shareBtn">
+                Get My Location
+            </button>
+
+            <button id="stopBtn" class="stop" disabled>
+                Stop Sharing
+            </button>
+
+            <p id="status">Waiting for location permission...</p>
+        </section>
+
+        <section class="details">
+            <h2>GPS INFORMATION</h2>
+
+            <div class="info">
+                <span>Latitude</span>
+                <strong id="latitude">Not available</strong>
+            </div>
+
+            <div class="info">
+                <span>Longitude</span>
+                <strong id="longitude">Not available</strong>
+            </div>
+
+            <div class="info">
+                <span>Accuracy</span>
+                <strong id="accuracy">Not available</strong>
+            </div>
+
+            <div class="info">
+                <span>Sharing status</span>
+                <strong id="sharing">OFF</strong>
+            </div>
+
+            <button id="copyBtn" class="copy" disabled>
+                Copy Google Maps Location
+            </button>
+        </section>
+
+        <section class="map-section">
+            <h2>YOUR LOCATION MAP</h2>
+            <div id="map"></div>
+        </section>
+
+    </main>
+
+    <footer>
+        KNOX LOCATION © 2026
+        <p>Your location is shared only with your permission.</p>
+    </footer>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>

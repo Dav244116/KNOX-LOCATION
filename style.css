@@ -1,0 +1,151 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080d16;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #101827;
+    border-bottom: 1px solid #263449;
+}
+
+.logo {
+    font-size: 21px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: #00d4ff;
+}
+
+.online {
+    color: #00e676;
+    font-size: 12px;
+}
+
+main {
+    width: 90%;
+    max-width: 850px;
+    margin: 40px auto;
+}
+
+.hero {
+    background: #111d2d;
+    text-align: center;
+    padding: 40px 20px;
+    border-radius: 15px;
+    border: 1px solid #263b53;
+}
+
+.location-icon {
+    font-size: 55px;
+    color: #00d4ff;
+    margin-bottom: 15px;
+}
+
+h1 {
+    font-size: 27px;
+    margin-bottom: 12px;
+}
+
+.hero p {
+    color: #9caec2;
+    margin-bottom: 25px;
+}
+
+button {
+    background: #00bde8;
+    color: #001018;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 5px;
+}
+
+button:hover {
+    background: #36d9ff;
+}
+
+button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.stop {
+    background: #ff4545;
+    color: white;
+}
+
+#status {
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.details, .map-section {
+    background: #111d2d;
+    padding: 25px;
+    border-radius: 15px;
+    margin-top: 25px;
+    border: 1px solid #263b53;
+}
+
+h2 {
+    font-size: 17px;
+    color: #00d4ff;
+    margin-bottom: 20px;
+}
+
+.info {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 15px 0;
+    border-bottom: 1px solid #29394e;
+}
+
+.info span {
+    color: #9caec2;
+}
+
+.info strong {
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+.copy {
+    margin-top: 20px;
+    width: 100%;
+}
+
+#map {
+    height: 350px;
+    width: 100%;
+    border-radius: 10px;
+    z-index: 1;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #718096;
+    font-size: 13px;
+}
+
+footer p {
+    margin-top: 8px;
+}
